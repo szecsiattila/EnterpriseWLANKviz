@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enterprise WLAN Kvíz</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+h1{
+    text-align:center;
+    color:#38bdf8;
+}
+
+.question{
+    background:#334155;
+    padding:18px;
+    margin-bottom:25px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.question h3{
+    margin-top:0;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:14px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+.result{
+    margin-top:25px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.correct{
+    color:#22c55e;
+}
+
+.wrong{
+    color:#ef4444;
+}
+
+.feedback{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+code{
+    background:#0f172a;
+    color:#facc15;
+    padding:2px 6px;
+    border-radius:5px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Enterprise WLAN Kvíz</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<h3>1. Mit jelent az enterprise WLAN?</h3>
+
+<label><input type="radio" name="q1" value="a">
+Nagyvállalati vezeték nélküli hálózati rendszer</label><br>
+
+<label><input type="radio" name="q1" value="b">
+Kizárólag otthoni WiFi hálózat</label><br>
+
+<label><input type="radio" name="q1" value="c">
+Mobilhálózati szolgáltatás</label>
+</div>
+
+<div class="question">
+<h3>2. Mire használják a wireless controllert?</h3>
+
+<label><input type="radio" name="q2" value="a">
+Access Pointok központi kezelésére</label><br>
+
+<label><input type="radio" name="q2" value="b">
+IP-címek kiosztására DHCP helyett</label><br>
+
+<label><input type="radio" name="q2" value="c">
+Internetkapcsolat titkosítására</label>
+</div>
+
+<div class="question">
+<h3>3. Mi a roaming célja WLAN hálózatban?</h3>
+
+<label><input type="radio" name="q3" value="a">
+Az eszköz megszakítás nélküli AP-váltása</label><br>
+
+<label><input type="radio" name="q3" value="b">
+Az SSID automatikus elrejtése</label><br>
+
+<label><input type="radio" name="q3" value="c">
+A WiFi csatorna manuális módosítása</label>
+</div>
+
+<div class="question">
+<h3>4. Mit jelent a 802.1X?</h3>
+
+<label><input type="radio" name="q4" value="a">
+Port alapú hálózati hitelesítési szabvány</label><br>
+
+<label><input type="radio" name="q4" value="b">
+WiFi csatornatervezési protokoll</label><br>
+
+<label><input type="radio" name="q4" value="c">
+VLAN trunking szabvány</label>
+</div>
+
+<div class="question">
+<h3>5. Mi a RADIUS szerver feladata?</h3>
+
+<label><input type="radio" name="q5" value="a">
+Hitelesítés és jogosultságkezelés</label><br>
+
+<label><input type="radio" name="q5" value="b">
+WiFi rádióerősség növelése</label><br>
+
+<label><input type="radio" name="q5" value="c">
+DNS rekordok kezelése</label>
+</div>
+
+<div class="question">
+<h3>6. Mire használható a site survey?</h3>
+
+<label><input type="radio" name="q6" value="a">
+WiFi lefedettség és interferencia felmérésére</label><br>
+
+<label><input type="radio" name="q6" value="b">
+Switch konfiguráció mentésére</label><br>
+
+<label><input type="radio" name="q6" value="c">
+Router firmware frissítésére</label>
+</div>
+
+<div class="question">
+<h3>7. Miért fontos a csatornatervezés?</h3>
+
+<label><input type="radio" name="q7" value="a">
+Az interferencia csökkentése miatt</label><br>
+
+<label><input type="radio" name="q7" value="b">
+A DHCP gyorsítása miatt</label><br>
+
+<label><input type="radio" name="q7" value="c">
+A VLAN-ok automatikus létrehozása miatt</label>
+</div>
+
+<div class="question">
+<h3>8. Mi az SSID?</h3>
+
+<label><input type="radio" name="q8" value="a">
+A vezeték nélküli hálózat neve</label><br>
+
+<label><input type="radio" name="q8" value="b">
+A WiFi antenna típusa</label><br>
+
+<label><input type="radio" name="q8" value="c">
+A titkosítás kulcsa</label>
+</div>
+
+<div class="question">
+<h3>9. Mi a WPA3 egyik előnye WPA2-höz képest?</h3>
+
+<label><input type="radio" name="q9" value="a">
+Erősebb hitelesítés és titkosítás</label><br>
+
+<label><input type="radio" name="q9" value="b">
+Nagyobb WiFi hatótávolság</label><br>
+
+<label><input type="radio" name="q9" value="c">
+Kisebb sávszélesség használat</label>
+</div>
+
+<div class="question">
+<h3>10. Miért előnyös a központi WLAN menedzsment?</h3>
+
+<label><input type="radio" name="q10" value="a">
+Egységes konfiguráció és egyszerűbb üzemeltetés</label><br>
+
+<label><input type="radio" name="q10" value="b">
+Nem szükséges több Access Point</label><br>
+
+<label><input type="radio" name="q10" value="c">
+Megszünteti az interferenciát</label>
+</div>
+
+<div class="question">
+<h3>11. Melyik eszköz biztosít vezeték nélküli kapcsolatot?</h3>
+
+<label><input type="radio" name="q11" value="a">
+Access Point</label><br>
+
+<label><input type="radio" name="q11" value="b">
+Patch panel</label><br>
+
+<label><input type="radio" name="q11" value="c">
+UPS</label>
+</div>
+
+<div class="question">
+<h3>12. Mit okozhat rossz WLAN tervezés?</h3>
+
+<label><input type="radio" name="q12" value="a">
+Interferencia és gyenge lefedettség</label><br>
+
+<label><input type="radio" name="q12" value="b">
+Gyorsabb roaming</label><br>
+
+<label><input type="radio" name="q12" value="c">
+Automatikus VLAN optimalizálás</label>
+</div>
+
+<div class="question">
+<h3>13. Mi történik roaming közben?</h3>
+
+<label><input type="radio" name="q13" value="a">
+Az eszköz másik AP-hoz kapcsolódik</label><br>
+
+<label><input type="radio" name="q13" value="b">
+A kliens új IP-címet kap minden esetben</label><br>
+
+<label><input type="radio" name="q13" value="c">
+A wireless controller újraindul</label>
+</div>
+
+<div class="question">
+<h3>14. Melyik frekvenciasáv használható WiFi hálózatoknál?</h3>
+
+<label><input type="radio" name="q14" value="a">
+2,4 GHz és 5 GHz</label><br>
+
+<label><input type="radio" name="q14" value="b">
+800 MHz és 900 MHz kizárólag</label><br>
+
+<label><input type="radio" name="q14" value="c">
+Csak 60 GHz</label>
+</div>
+
+<div class="question">
+<h3>15. Mi a captive portal célja WLAN hálózatban?</h3>
+
+<label><input type="radio" name="q15" value="a">
+Felhasználói azonosítás vagy beléptetés</label><br>
+
+<label><input type="radio" name="q15" value="b">
+WiFi rádiók hűtése</label><br>
+
+<label><input type="radio" name="q15" value="c">
+Access Point firmware mentése</label>
+</div>
+
+<div class="question">
+<h3>16. Melyik állítás igaz a WPA2-Enterprise módra?</h3>
+
+<label><input type="radio" name="q16" value="a">
+RADIUS szervert használ hitelesítéshez</label><br>
+
+<label><input type="radio" name="q16" value="b">
+Csak otthoni hálózatokban használható</label><br>
+
+<label><input type="radio" name="q16" value="c">
+Nem támogatja a 802.1X-et</label>
+</div>
+
+<div class="question">
+<h3>17. Mi a site survey egyik célja?</h3>
+
+<label><input type="radio" name="q17" value="a">
+Optimális AP elhelyezés meghatározása</label><br>
+
+<label><input type="radio" name="q17" value="b">
+DHCP scope létrehozása</label><br>
+
+<label><input type="radio" name="q17" value="c">
+Switch stacking konfiguráció készítése</label>
+</div>
+
+<div class="question">
+<h3>18. Miért fontos az enterprise WLAN-ban a központi hitelesítés?</h3>
+
+<label><input type="radio" name="q18" value="a">
+Biztonságosabb és könnyebben kezelhető hozzáférés</label><br>
+
+<label><input type="radio" name="q18" value="b">
+Növeli a rádiójel erősségét</label><br>
+
+<label><input type="radio" name="q18" value="c">
+Csökkenti a switch portok számát</label>
+</div>
+
+<button type="button" onclick="checkQuiz()">Kvíz kiértékelése</button>
+
+<div class="result" id="result"></div>
+
+</form>
+
+</div>
+
+<script>
+
+function checkQuiz(){
+
+const answers = {
+
+q1:{correct:"a",text:"Nagyvállalati vezeték nélküli hálózati rendszer"},
+q2:{correct:"a",text:"Access Pointok központi kezelésére"},
+q3:{correct:"a",text:"Az eszköz megszakítás nélküli AP-váltása"},
+q4:{correct:"a",text:"Port alapú hálózati hitelesítési szabvány"},
+q5:{correct:"a",text:"Hitelesítés és jogosultságkezelés"},
+q6:{correct:"a",text:"WiFi lefedettség és interferencia felmérésére"},
+q7:{correct:"a",text:"Az interferencia csökkentése miatt"},
+q8:{correct:"a",text:"A vezeték nélküli hálózat neve"},
+q9:{correct:"a",text:"Erősebb hitelesítés és titkosítás"},
+q10:{correct:"a",text:"Egységes konfiguráció és egyszerűbb üzemeltetés"},
+q11:{correct:"a",text:"Access Point"},
+q12:{correct:"a",text:"Interferencia és gyenge lefedettség"},
+q13:{correct:"a",text:"Az eszköz másik AP-hoz kapcsolódik"},
+q14:{correct:"a",text:"2,4 GHz és 5 GHz"},
+q15:{correct:"a",text:"Felhasználói azonosítás vagy beléptetés"},
+q16:{correct:"a",text:"RADIUS szervert használ hitelesítéshez"},
+q17:{correct:"a",text:"Optimális AP elhelyezés meghatározása"},
+q18:{correct:"a",text:"Biztonságosabb és könnyebben kezelhető hozzáférés"}
+
+};
+
+let score = 0;
+
+document.querySelectorAll(".feedback").forEach(el => el.remove());
+
+document.querySelectorAll(".question").forEach(q => {
+q.style.border = "none";
+});
+
+for(let q in answers){
+
+let selected = document.querySelector(`input[name="${q}"]:checked`);
+let firstInput = document.querySelector(`input[name="${q}"]`);
+
+if(!firstInput) continue;
+
+let questionDiv = firstInput.closest(".question");
+
+if(selected && selected.value === answers[q].correct){
+
+score++;
+
+questionDiv.style.border = "3px solid #22c55e";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#22c55e";
+feedback.innerHTML = "✔ Helyes válasz!";
+questionDiv.appendChild(feedback);
+
+}else{
+
+questionDiv.style.border = "3px solid #ef4444";
+
+let feedback = document.createElement("div");
+feedback.className = "feedback";
+feedback.style.color = "#ef4444";
+feedback.innerHTML = `✖ Helyes válasz: <b>${answers[q].text}</b>`;
+questionDiv.appendChild(feedback);
+
+}
+
+}
+
+const result = document.getElementById("result");
+
+result.innerHTML = `Eredmény: ${score} / 18`;
+
+if(score >= 15){
+
+result.className = "result correct";
+result.innerHTML += "<br>Kiváló! A roaming simább lett, mint egy marketinges WiFi demó videóban.";
+
+}else if(score >= 9){
+
+result.className = "result";
+result.innerHTML += "<br>Nem rossz. A wireless controller még nem kezdett pániklogokat írni.";
+
+}else{
+
+result.className = "result wrong";
+result.innerHTML += "<br>A site survey kimaradt, az AP-k összevesztek a csatornákon, és mindenki a WiFi-t hibáztatja.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
